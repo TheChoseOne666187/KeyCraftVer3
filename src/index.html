@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyCraft Studio — Mechanical Keyboard Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header id="main-header">
+    <h1>KeyCraft Studio</h1>
+    <p class="site-description">Add mechanical keyboards and switch builds, edit specs, and remove entries.</p>
+    <img
+      class="keyboard-preview"
+      src="images/keychron-q1-pro.jpg"
+      alt="Keychron Q1 Pro 75 percent mechanical keyboard layout with rotary knob"
+    >
+  </header>
+
+  <main>
+
+    <section class="add-box" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add Keyboard</h2>
+      <form id="add-keyboard-form" novalidate>
+        <div class="form-field">
+          <label for="title-input">Keyboard Model</label>
+          <input type="text" id="title-input" name="title" placeholder="e.g. Keychron Q1 Pro" maxlength="120" required>
+        </div>
+
+        <div class="form-field">
+          <label for="switch-input">Switch Customization</label>
+          <input type="text" id="switch-input" name="switch_type" placeholder="e.g. Gateron Oil King (Linear)" maxlength="120" required>
+        </div>
+
+     
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+        <button type="submit" id="add-btn" class="btn-add">Add</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">Saved Keyboards</h2>
+      <ul id="item-list" aria-live="polite"></ul>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p>KeyCraft Studio</p>
+  </footer>
+</body>
+</html>
