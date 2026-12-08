@@ -1,5 +1,6 @@
 # KeyCraft Studio (CRUD Final Project)
-**CISW 128 — Talamantes**
+**CISW 128 — MacManus**
+https://keycraftver3.netlify.app/
 
 ## Application Overview
 
@@ -12,8 +13,7 @@
   - **Update / Customize:** Edit both the keyboard name and switch customization inline inside each card.
   - **Delete:** Remove saved keyboard records from the database with confirmation.
   - **Validation:** Rejects empty keyboard names or switch customizations on both the frontend and backend.
-- **Netlify URL:** `https://your-site-name.netlify.app` *(Replace with your live Netlify URL after deploying.)*
-- **Known Issues:** None known. As noted in the starter specification, there is no user authentication, so anyone with access to the public URL can modify records.
+- **Netlify URL:** https://keycraftver3.netlify.app/
 
 ---
 
